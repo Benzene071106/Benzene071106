@@ -27,7 +27,7 @@
 |---|---|---|
 | 🧬 **DRIE** (Deterministic Rule Induction Engine) | Prototype that automatically synthesizes Sigma detection rules from network flow baselines | Python, Sigma, CSE-CIC-IDS2018 |
 | 🛡️ **Security Log Analysis & Threat Detection Dashboard** | Team project (4 members): ML anomaly detection on network and log data, with attribution-driven MITRE ATT&CK mapping and SOC-style dashboards. Built on CSE-CIC-IDS2018 and NF-UQ-NIDS-v2 | Python, ML, Streamlit, Power BI |
-| ⚖️ [**Rebuttal**](https://github.com/KRISH-SINGH-10/Rebuttal) | Team project: AI agent that investigates PayPal disputes and recommends whether to fight, offer or refund, backed by source-cited evidence. Acts only after seller approval (human-in-the-loop) | Next.js, Gemini, PayPal Agent Toolkit |
+| ⚖️ [**Countermove**](https://github.com/KRISH-SINGH-10/Rebuttal) | Team project: AI agent that investigates PayPal disputes and recommends whether to fight, offer or refund, backed by source-cited evidence. Acts only after seller approval (human-in-the-loop) | Next.js, Gemini, PayPal Agent Toolkit |
 | 🏥 [**ClaimClear**](https://github.com/KRISH-SINGH-10/ClaimClear) | Team CampusX: audits hospital bills against insurance policies line by line, citing the exact clause behind every deduction. AI extraction plus a deterministic rules engine | Python, FastAPI, Gemini, Cloud Run |
 | 🧾 **udhaar-agent** | Voice-first udhaar (credit) ledger agent for kirana shops | See repo |
 | 🎓 **alumni-connect** | Alumni and student platform, deployed on Render | Python, Flask |
